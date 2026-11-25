@@ -1,0 +1,8 @@
+# claude-duet-voice allowlist: only voice clips and their line lists are ever committed
+*
+!.gitignore
+!README.md
+!voice/
+!voice/*/
+!voice/*/*.wav
+!voice/*/lines.txt
