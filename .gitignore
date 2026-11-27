@@ -1,8 +1,15 @@
-# claude-duet-voice allowlist: only voice clips and their line lists are ever committed
+# claude-duet-voice allowlist: only voice clips, their line lists and the voice workflow are ever committed
 *
 !.gitignore
 !README.md
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml
+!.github/scripts/
+!.github/scripts/*.py
 !voice/
 !voice/*/
 !voice/*/*.wav
 !voice/*/lines.txt
+!voice/*/manifest.json
+!voice/*/error.txt
