@@ -29,43 +29,20 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Which episodes changed
-        id: which
-        env:
-          INPUT_SLUG: ${{ github.event.inputs.slug }}
-        run: |
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json, os, re
-          slugs = set()
-          if os.environ.get('INPUT_SLUG'):
-              slugs = {s.strip() for s in os.environ['INPUT_SLUG'].split(',') if s.strip()}
-          else:
-              ev = json.load(open(os.environ['GITHUB_EVENT_PATH']))
-              for c in ev.get('commits', []):
-                  for f in c.get('added', []) + c.get('modified', []):
-                      m = re.fullmatch(r'voice/([A-Za-z0-9_-]+)/lines\.txt', f)
-                      if m: slugs.add(m.group(1))
-          slugs = sorted(s for s in slugs if re.fullmatch(r'[A-Za-z0-9_-]+', s))
-          print('slugs=' + ','.join(slugs))
-          PY
-
       - name: Make clips with DeepSeek
-        if: steps.which.outputs.slugs != ''
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ONLY_SLUG: ${{ steps.which.outputs.slugs }}
+          ONLY_SLUG: ${{ github.event.inputs.slug }}
         run: python3 .github/scripts/make_voice.py
 
       - name: Commit clips
-        if: always() && steps.which.outputs.slugs != ''
-        env:
-          SLUGS: ${{ steps.which.outputs.slugs }}
+        if: always()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for s in ${SLUGS//,/ }; do git add -A "voice/$s"; done
+          git add -A voice
           if git diff --cached --quiet; then echo 'nothing to commit'; exit 0; fi
-          git commit -q -m "voice clips: ${SLUGS} [bot]"
+          git commit -q -m "voice clips [bot]"
           for i in 1 2 3 4 5; do
             git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep $((i * 3))

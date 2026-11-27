@@ -87,6 +87,14 @@ def tts(key, text, voice):
 def digest(voice, spoken):
     return hashlib.sha256(f'{voice}|{spoken}'.encode()).hexdigest()[:16]
 
+def needs_work(d, lt):
+    """Auto mode (on push): an episode needs clips when its lines.txt differs from what manifest.json last saw,
+    or it has no manifest and no clips yet. Folders made by hand (clips, no manifest) are left alone."""
+    mf = os.path.join(d, 'manifest.json')
+    if not os.path.exists(mf): return not glob.glob(os.path.join(d, '*.wav'))
+    m = json.load(open(mf, encoding='utf-8'))
+    return m.get('lines_sha') != hashlib.sha256(open(lt, 'rb').read()).hexdigest()[:16] or not m.get('complete')
+
 def main():
     key = os.environ.get('DEEPSEEK_API_KEY', '').strip()
     if not key: sys.exit('DEEPSEEK_API_KEY secret is not set (Settings > Secrets and variables > Actions)')
@@ -95,6 +103,7 @@ def main():
     for lt in sorted(glob.glob('voice/*/lines.txt')):
         d = os.path.dirname(lt); slug = os.path.basename(d)
         if only and slug not in only: continue
+        if not only and not needs_work(d, lt): continue
         mf, err = os.path.join(d, 'manifest.json'), os.path.join(d, 'error.txt')
         try:
             voice, lines = parse(lt)
