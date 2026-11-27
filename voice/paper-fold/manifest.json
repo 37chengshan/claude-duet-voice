@@ -2,7 +2,7 @@
  "slug": "paper-fold",
  "voice": "stella",
  "lines": 21,
- "lines_sha": "1f766cb10dec9ef5",
+ "lines_sha": "1e1105310e08abed",
  "complete": true,
  "clips": {
   "001": {
@@ -120,10 +120,10 @@
    "seconds": 2.96
   },
   "020": {
-   "hash": "8071032032022bd7",
-   "text": "那折到太阳，要几次？",
-   "spoken": "那折到太阳，要几次？",
-   "seconds": 2.36
+   "hash": "40790477bbd0fbea",
+   "text": "那要折到太阳，得折几次？",
+   "spoken": "那要折到太阳，得折几次？",
+   "seconds": 2.84
   },
   "021": {
    "hash": "0ecc92d1ac5ca658",
