@@ -2,7 +2,7 @@
  "slug": "2026-11-28-minimind",
  "voice": "stella",
  "lines": 21,
- "lines_sha": "79180a6b4f1c7e83",
+ "lines_sha": "1e74a2a01857ee9a",
  "complete": true,
  "clips": {
   "001": {
@@ -30,10 +30,10 @@
    "seconds": 3.08
   },
   "005": {
-   "hash": "d8e75c71d9ec0345",
-   "text": "它怎么做到的？拆开看：中间 8 层只做一件事，看前面的字，猜下一个。",
-   "spoken": "它怎么做到的？拆开看：中间八层只做一件事，看前面的字，猜下一个。",
-   "seconds": 6.88
+   "hash": "2642b3cbc6d53f26",
+   "text": "它怎么做到的？整个模型只做一件事：看前面的 token，猜下一个。中间 8 层，每层都回头看一遍前面所有的 token。",
+   "spoken": "它怎么做到的？整个模型只做一件事：看前面的token，猜下一个。中间八层，每层都回头看一遍前面所有的token。",
+   "seconds": 10.12
   },
   "006": {
    "hash": "7f6b8ac3e0a858cd",
