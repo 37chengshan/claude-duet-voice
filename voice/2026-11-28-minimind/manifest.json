@@ -2,7 +2,7 @@
  "slug": "2026-11-28-minimind",
  "voice": "stella",
  "lines": 21,
- "lines_sha": "abd07ab144a822e1",
+ "lines_sha": "79180a6b4f1c7e83",
  "complete": true,
  "clips": {
   "001": {
@@ -30,10 +30,10 @@
    "seconds": 3.08
   },
   "005": {
-   "hash": "a0e6605fbd63305e",
-   "text": "它怎么做到的？我们拆开看。",
-   "spoken": "它怎么做到的？我们拆开看。",
-   "seconds": 2.8
+   "hash": "d8e75c71d9ec0345",
+   "text": "它怎么做到的？拆开看：中间 8 层只做一件事，看前面的字，猜下一个。",
+   "spoken": "它怎么做到的？拆开看：中间八层只做一件事，看前面的字，猜下一个。",
+   "seconds": 6.88
   },
   "006": {
    "hash": "7f6b8ac3e0a858cd",
@@ -78,10 +78,10 @@
    "seconds": 4.28
   },
   "013": {
-   "hash": "d038f6213d6a3805",
-   "text": "比整个 MiniMind 还大。",
-   "spoken": "比整个MiniMind还大。",
-   "seconds": 1.92
+   "hash": "980cd6421883f6aa",
+   "text": "比整个 MiniMind 还大；而 MiniMind 自己的表，只要 491.5 万。",
+   "spoken": "比整个MiniMind还大；而MiniMind自己的表，只要四百九十一点五万。",
+   "seconds": 6.32
   },
   "014": {
    "hash": "ea906f18a9a89099",
