@@ -2,7 +2,7 @@
  "slug": "2026-11-28-air-layer",
  "voice": "stella",
  "lines": 19,
- "lines_sha": "06cb6fd988635578",
+ "lines_sha": "d1737e1a90c363ee",
  "complete": true,
  "clips": {
   "001": {
@@ -114,10 +114,10 @@
    "seconds": 3.48
   },
   "019": {
-   "hash": "14f03cadadd1b45b",
-   "text": "才是一件完整的空气衣。",
-   "spoken": "才是一件完整的空气衣。",
-   "seconds": 2.4
+   "hash": "e80e90d96bb9cf04",
+   "text": "才算把这层空气穿好了。",
+   "spoken": "才算把这层空气穿好了。",
+   "seconds": 2.12
   }
  }
 }

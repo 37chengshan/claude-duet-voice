@@ -2,7 +2,7 @@
  "slug": "2026-11-28-orbit-brake",
  "voice": "stella",
  "lines": 19,
- "lines_sha": "0dadc44cf2bac9c3",
+ "lines_sha": "7269f4ac3715db00",
  "complete": true,
  "clips": {
   "001": {
@@ -54,10 +54,10 @@
    "seconds": 2.96
   },
   "009": {
-   "hash": "7a4c177c3c76800c",
-   "text": "那里一圈更长，你反而落后了。",
-   "spoken": "那里一圈更长，你反而落后了。",
-   "seconds": 2.72
+   "hash": "c55f3419d654b62c",
+   "text": "那里绕一圈要更久，你反而落后了。",
+   "spoken": "那里绕一圈要更久，你反而落后了。",
+   "seconds": 3.04
   },
   "010": {
    "hash": "873382950566e8b4",

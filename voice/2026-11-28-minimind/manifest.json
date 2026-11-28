@@ -2,7 +2,7 @@
  "slug": "2026-11-28-minimind",
  "voice": "stella",
  "lines": 21,
- "lines_sha": "854c3380a0cbefa8",
+ "lines_sha": "abd07ab144a822e1",
  "complete": true,
  "clips": {
   "001": {
@@ -54,10 +54,10 @@
    "seconds": 3.28
   },
   "009": {
-   "hash": "348cec6ca43a1b0b",
-   "text": "通义千问 2 有十五万多个。",
-   "spoken": "通义千问二有十五万多个。",
-   "seconds": 2.72
+   "hash": "5276043c84ddcc58",
+   "text": "阿里的千问 2，有十五万多个。",
+   "spoken": "阿里的千问二，有十五万多个。",
+   "seconds": 3.08
   },
   "010": {
    "hash": "25334dcc18eec736",
