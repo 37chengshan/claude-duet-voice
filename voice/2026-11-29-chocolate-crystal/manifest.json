@@ -2,7 +2,7 @@
  "slug": "2026-11-29-chocolate-crystal",
  "voice": "stella",
  "lines": 15,
- "lines_sha": "7637f6db86356fe3",
+ "lines_sha": "e68fc35cb96f2839",
  "complete": true,
  "clips": {
   "001": {
@@ -54,16 +54,16 @@
    "seconds": 4.12
   },
   "009": {
-   "hash": "06d5726d5cf70bc7",
-   "text": "再降到 28 度，让第四型和第五型的晶核一起长出来；",
-   "spoken": "再降到二十八度，让第四型和第五型的晶核一起长出来；",
-   "seconds": 4.92
+   "hash": "861fa1a9ae774262",
+   "text": "再降到 27 度左右，让第四型和第五型的晶核一起长出来；",
+   "spoken": "再降到二十七度左右，让第四型和第五型的晶核一起长出来；",
+   "seconds": 5.24
   },
   "010": {
-   "hash": "40eb258191912479",
-   "text": "然后，再加热到 32 度。",
-   "spoken": "然后，再加热到三十二度。",
-   "seconds": 3.0
+   "hash": "1a6e29efffaf2109",
+   "text": "然后，再加热到 31 度左右。",
+   "spoken": "然后，再加热到三十一度左右。",
+   "seconds": 3.2
   },
   "011": {
    "hash": "c4a68af62df47107",
