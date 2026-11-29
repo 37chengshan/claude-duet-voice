@@ -2,7 +2,7 @@
  "slug": "2026-11-29-drone-show",
  "voice": "stella",
  "lines": 18,
- "lines_sha": "b916dea3cf5542f6",
+ "lines_sha": "ce2ecd290cc256f9",
  "complete": true,
  "clips": {
   "001": {
@@ -48,10 +48,10 @@
    "seconds": 2.92
   },
   "008": {
-   "hash": "e4ed9f8a7ca8ba20",
-   "text": "普通的单频 GPS，水平误差在 2 米上下。",
-   "spoken": "普通的单频GPS，水平误差在二米上下。",
-   "seconds": 4.2
+   "hash": "aa92fbc6852cc157",
+   "text": "就算是好的单频 GPS，水平误差也在 2 米上下。",
+   "spoken": "就算是好的单频GPS，水平误差也在二米上下。",
+   "seconds": 4.92
   },
   "009": {
    "hash": "be0a8fd6ed4455ae",
@@ -66,10 +66,10 @@
    "seconds": 4.6
   },
   "011": {
-   "hash": "d1b26fb804f6e0d0",
-   "text": "卫星信号穿过大气会走偏，离得近的接收机，偏得几乎一样。",
-   "spoken": "卫星信号穿过大气会走偏，离得近的接收机，偏得几乎一样。",
-   "seconds": 5.08
+   "hash": "8cc8ee68cde8debc",
+   "text": "信号穿过大气会被拖慢，距离就算偏了；离得近的接收机，偏得几乎一样。",
+   "spoken": "信号穿过大气会被拖慢，距离就算偏了；离得近的接收机，偏得几乎一样。",
+   "seconds": 6.84
   },
   "012": {
    "hash": "625b31879ec863ac",
