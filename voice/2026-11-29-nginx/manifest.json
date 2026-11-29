@@ -2,7 +2,7 @@
  "slug": "2026-11-29-nginx",
  "voice": "stella",
  "lines": 17,
- "lines_sha": "76e8e06eb9785456",
+ "lines_sha": "8c2cc47dd92b071b",
  "complete": true,
  "clips": {
   "001": {
@@ -30,10 +30,10 @@
    "seconds": 2.6
   },
   "005": {
-   "hash": "58cd57712a44b123",
-   "text": "老办法是一个连接配一个线程，像棋手只下一盘棋，对手不动，他就干等。",
-   "spoken": "老办法是一个连接配一个线程，像棋手只下一盘棋，对手不动，他就干等。",
-   "seconds": 6.52
+   "hash": "2046563586a36462",
+   "text": "老办法是一个连接配一个线程，像棋手只下一盘棋，对手不动就干等。",
+   "spoken": "老办法是一个连接配一个线程，像棋手只下一盘棋，对手不动就干等。",
+   "seconds": 6.36
   },
   "006": {
    "hash": "a13fcacb12977f14",
@@ -84,10 +84,10 @@
    "seconds": 5.96
   },
   "014": {
-   "hash": "850a4045da95377b",
-   "text": "改配置也不断线：执行 reload，master 读新配置，开一批新 worker 接新连接。",
-   "spoken": "改配置也不断线：执行reload，master读新配置，开一批新worker接新连接。",
-   "seconds": 6.84
+   "hash": "464a4263920ccca9",
+   "text": "改配置也不断线：执行 reload，master 读新配置，开一批新 worker。",
+   "spoken": "改配置也不断线：执行reload，master读新配置，开一批新worker。",
+   "seconds": 6.68
   },
   "015": {
    "hash": "a644aca0e4bf3863",
@@ -102,10 +102,10 @@
    "seconds": 5.64
   },
   "017": {
-   "hash": "4b3ef9b4561ac5d1",
-   "text": "一个线程，不等任何人。这就是 nginx 快的原因。",
-   "spoken": "一个线程，不等任何人。这就是nginx快的原因。",
-   "seconds": 4.4
+   "hash": "92ac1f9c13ebe646",
+   "text": "一个线程，不等任何人，这就是它快的原因。",
+   "spoken": "一个线程，不等任何人，这就是它快的原因。",
+   "seconds": 4.2
   }
  }
 }
