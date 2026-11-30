@@ -2,7 +2,7 @@
  "slug": "2026-11-30-carried-out",
  "voice": "stella",
  "lines": 12,
- "lines_sha": "5e04663296d2301e",
+ "lines_sha": "50444c0879154951",
  "complete": true,
  "clips": {
   "001": {
@@ -48,10 +48,10 @@
    "seconds": 4.44
   },
   "008": {
-   "hash": "8d53ef678fefd8a9",
-   "text": "NASA 测过：飞行约两周后，14 名航天员里有 9 人站不满 10 分钟。",
-   "spoken": "NASA测过：飞行约两周后，十四名航天员里有九人站不满十分钟。",
-   "seconds": 6.04
+   "hash": "97a032e9b20fed7d",
+   "text": "NASA 测过：飞行一到两周后，14 名航天员里有 9 人站不满 10 分钟。",
+   "spoken": "NASA测过：飞行一到两周后，十四名航天员里有九人站不满十分钟。",
+   "seconds": 6.44
   },
   "009": {
    "hash": "08e2378839e0b21f",
