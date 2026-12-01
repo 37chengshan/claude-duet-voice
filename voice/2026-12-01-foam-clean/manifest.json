@@ -2,7 +2,7 @@
  "slug": "2026-12-01-foam-clean",
  "voice": "stella",
  "lines": 20,
- "lines_sha": "07208af303e19724",
+ "lines_sha": "8e02083e30554a3d",
  "complete": true,
  "clips": {
   "001": {
@@ -78,10 +78,10 @@
    "seconds": 3.8
   },
   "013": {
-   "hash": "6400b4e13e8531b5",
-   "text": "洗衣机的洗涤剂，反而特意做成低泡：",
-   "spoken": "洗衣机的洗涤剂，反而特意做成低泡：",
-   "seconds": 3.44
+   "hash": "c8010616cc11c415",
+   "text": "滚筒洗衣机的洗涤剂，反而特意做成低泡：",
+   "spoken": "滚筒洗衣机的洗涤剂，反而特意做成低泡：",
+   "seconds": 3.8
   },
   "014": {
    "hash": "da5e0d53b69c1e6e",
