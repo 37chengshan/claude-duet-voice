@@ -2,7 +2,7 @@
  "slug": "2026-11-29-nginx",
  "voice": "stella",
  "lines": 18,
- "lines_sha": "66bb097079ba2ea2",
+ "lines_sha": "394170e669fe5148",
  "complete": true,
  "clips": {
   "001": {
@@ -66,10 +66,10 @@
    "seconds": 6.0
   },
   "011": {
-   "hash": "680336e0f157599e",
-   "text": "进程分两种：master 负责读配置、占端口，worker 干所有的活。",
-   "spoken": "进程分两种：master负责读配置、占端口，worker干所有的活。",
-   "seconds": 5.96
+   "hash": "ee82ee92b55156b9",
+   "text": "核心进程分两种：master 负责读配置、占端口，worker 干所有的活。",
+   "spoken": "核心进程分两种：master负责读配置、占端口，worker干所有的活。",
+   "seconds": 6.52
   },
   "012": {
    "hash": "4b2b8cdfdeeb7dee",
