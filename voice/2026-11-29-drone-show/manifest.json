@@ -1,8 +1,8 @@
 {
  "slug": "2026-11-29-drone-show",
  "voice": "stella",
- "lines": 18,
- "lines_sha": "ce2ecd290cc256f9",
+ "lines": 19,
+ "lines_sha": "b6e099441edbbd23",
  "complete": true,
  "clips": {
   "001": {
@@ -112,6 +112,12 @@
    "text": "所以天上的队形，不是商量出来的，是每一架各自算准的。",
    "spoken": "所以天上的队形，不是商量出来的，是每一架各自算准的。",
    "seconds": 5.12
+  },
+  "019": {
+   "hash": "c601dcf09a1d8e8b",
+   "text": "如果你也以为无人机是在互相商量队形，点个免费的赞。",
+   "spoken": "如果你也以为无人机是在互相商量队形，点个免费的赞。",
+   "seconds": 4.8
   }
  }
 }

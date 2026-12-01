@@ -1,8 +1,8 @@
 {
  "slug": "2026-11-29-nginx",
  "voice": "stella",
- "lines": 17,
- "lines_sha": "d07900ab556dda41",
+ "lines": 18,
+ "lines_sha": "9caef515321c5b38",
  "complete": true,
  "clips": {
   "001": {
@@ -106,6 +106,12 @@
    "text": "一个线程，不等任何人，这就是它快的原因。",
    "spoken": "一个线程，不等任何人，这就是它快的原因。",
    "seconds": 4.2
+  },
+  "018": {
+   "hash": "4df5cf15d764e11b",
+   "text": "如果你也以为高并发就得开很多线程，点个免费的赞。",
+   "spoken": "如果你也以为高并发就得开很多线程，点个免费的赞。",
+   "seconds": 4.4
   }
  }
 }
