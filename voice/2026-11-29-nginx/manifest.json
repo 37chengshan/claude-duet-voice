@@ -2,13 +2,13 @@
  "slug": "2026-11-29-nginx",
  "voice": "stella",
  "lines": 18,
- "lines_sha": "9caef515321c5b38",
+ "lines_sha": "66bb097079ba2ea2",
  "complete": true,
  "clips": {
   "001": {
-   "hash": "b732f3d507bab1b8",
-   "text": "今天 GitHub 热榜上有个老面孔：nginx，三万三千多颗星。",
-   "spoken": "今天GitHub热榜上有个老面孔：nginx，三万三千多颗星。",
+   "hash": "c03e15fdd1115e04",
+   "text": "最近 GitHub 热榜上有个老面孔：nginx，三万三千多颗星。",
+   "spoken": "最近GitHub热榜上有个老面孔：nginx，三万三千多颗星。",
    "seconds": 5.2
   },
   "002": {

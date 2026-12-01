@@ -2,7 +2,7 @@
  "slug": "2026-11-29-ghost-downloader",
  "voice": "stella",
  "lines": 21,
- "lines_sha": "64c6e93878f22bab",
+ "lines_sha": "b0ded1f8f3be629a",
  "complete": true,
  "clips": {
   "001": {
@@ -12,10 +12,10 @@
    "seconds": 3.8
   },
   "002": {
-   "hash": "7dda379bcbd7450d",
-   "text": "今天 GitHub 热榜上的 Ghost Downloader 3，把答案写在了源码里。",
-   "spoken": "今天GitHub热榜上的Ghost Downloader三，把答案写在了源码里。",
-   "seconds": 4.84
+   "hash": "409bb3a45ebb4fc8",
+   "text": "最近 GitHub 热榜上的 Ghost Downloader 3，把答案写在了源码里。",
+   "spoken": "最近GitHub热榜上的Ghost Downloader三，把答案写在了源码里。",
+   "seconds": 4.96
   },
   "003": {
    "hash": "485717a37f32c074",
