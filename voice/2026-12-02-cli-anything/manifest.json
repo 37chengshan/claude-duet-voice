@@ -1,0 +1,141 @@
+{
+ "slug": "2026-12-02-cli-anything",
+ "voice": "stella",
+ "lines": 22,
+ "lines_sha": "6e4df3a583150634",
+ "complete": true,
+ "clips": {
+  "001": {
+   "hash": "4761190eab8fed82",
+   "text": "让 AI 去用 GIMP、Blender，它是在点界面吗？",
+   "spoken": "让AI去用GIMP、Blender，它是在点界面吗？",
+   "seconds": 4.32
+  },
+  "002": {
+   "hash": "7faa2bac32de2cdd",
+   "text": "最近 GitHub 热榜上的 CLI-Anything，快七万 Star，",
+   "spoken": "最近GitHub热榜上的CLI-Anything，快七万Star，",
+   "seconds": 4.56
+  },
+  "003": {
+   "hash": "62cc36312055f241",
+   "text": "想把图形软件，都变成 AI 能直接敲的命令。",
+   "spoken": "想把图形软件，都变成AI能直接敲的命令。",
+   "seconds": 4.08
+  },
+  "004": {
+   "hash": "b472d6f8501ec60c",
+   "text": "很多人以为，它是让 AI 看截图、点按钮。",
+   "spoken": "很多人以为，它是让AI看截图、点按钮。",
+   "seconds": 3.68
+  },
+  "005": {
+   "hash": "e2435cec8c1aba15",
+   "text": "其实它一个窗口都不开，直接去找软件背后的引擎。",
+   "spoken": "其实它一个窗口都不开，直接去找软件背后的引擎。",
+   "seconds": 4.32
+  },
+  "006": {
+   "hash": "fa98f552dec1b445",
+   "text": "每条命令只改一份工程文件，改前存快照，最多撤销 50 步。",
+   "spoken": "每条命令只改一份工程文件，改前存快照，最多撤销五十步。",
+   "seconds": 5.56
+  },
+  "007": {
+   "hash": "82240c61caefcaaa",
+   "text": "到导出时，才写成软件自己的格式：",
+   "spoken": "到导出时，才写成软件自己的格式：",
+   "seconds": 3.44
+  },
+  "008": {
+   "hash": "7aef2bd193fef3ec",
+   "text": "文档写成 ODF 压缩包，3D 场景写成 bpy 脚本。",
+   "spoken": "文档写成ODF压缩包，三D场景写成bpy脚本。",
+   "seconds": 5.16
+  },
+  "009": {
+   "hash": "15c38be21cb05c2e",
+   "text": "再在后台调起真软件：LibreOffice 无界面转 PDF，",
+   "spoken": "再在后台调起真软件：LibreOffice无界面转PDF，",
+   "seconds": 4.96
+  },
+  "010": {
+   "hash": "07305580e9a8b79e",
+   "text": "剪辑工程交给 melt 渲染，GIMP 跑批处理脚本。",
+   "spoken": "剪辑工程交给melt渲染，GIMP跑批处理脚本。",
+   "seconds": 4.64
+  },
+  "011": {
+   "hash": "0fcf05eb3a97d6e7",
+   "text": "这些命令行是谁写的？不是一个生成器程序，",
+   "spoken": "这些命令行是谁写的？不是一个生成器程序，",
+   "seconds": 3.76
+  },
+  "012": {
+   "hash": "a6923743d8ed56b9",
+   "text": "而是一份七百多行的说明书，让编程 AI 分七个阶段照着写。",
+   "spoken": "而是一份七百多行的说明书，让编程AI分七个阶段照着写。",
+   "seconds": 5.2
+  },
+  "013": {
+   "hash": "06234d8ead68b108",
+   "text": "第一阶段，就是找到引擎，把每个按钮对上一个函数。",
+   "spoken": "第一阶段，就是找到引擎，把每个按钮对上一个函数。",
+   "seconds": 4.56
+  },
+  "014": {
+   "hash": "5578cc2153c73e88",
+   "text": "测试也必须调用真软件：",
+   "spoken": "测试也必须调用真软件：",
+   "seconds": 2.28
+  },
+  "015": {
+   "hash": "62b46980af3290ce",
+   "text": "导出的 PDF 要验文件头，软件没装就判失败，不许跳过。",
+   "spoken": "导出的PDF要验文件头，软件没装就判失败，不许跳过。",
+   "seconds": 5.4
+  },
+  "016": {
+   "hash": "341691b18532bad3",
+   "text": "写完再从代码里抽出一份技能说明，",
+   "spoken": "写完再从代码里抽出一份技能说明，",
+   "seconds": 3.08
+  },
+  "017": {
+   "hash": "09c776490299eb65",
+   "text": "AI 读了就知道有哪些命令，加个 json 参数就出结构化结果。",
+   "spoken": "AI读了就知道有哪些命令，加个json参数就出结构化结果。",
+   "seconds": 4.92
+  },
+  "018": {
+   "hash": "49bc4362674e4a39",
+   "text": "注册表里登记了 79 个，cli-hub 一条命令就能装。",
+   "spoken": "注册表里登记了七十九个，cli-hub一条命令就能装。",
+   "seconds": 4.72
+  },
+  "019": {
+   "hash": "85ebcc64d0741688",
+   "text": "但别全信 README：它说不许兜底，",
+   "spoken": "但别全信README：它说不许兜底，",
+   "seconds": 3.36
+  },
+  "020": {
+   "hash": "76f325ecc0c56a76",
+   "text": "可 GIMP 没装时，代码会退回 Pillow 库自己画。",
+   "spoken": "可GIMP没装时，代码会退回Pillow库自己画。",
+   "seconds": 4.88
+  },
+  "021": {
+   "hash": "7ff368fbcb5a9a7d",
+   "text": "Blender 的渲染命令，这一版也只写出脚本，真渲染得另外跑。",
+   "spoken": "Blender的渲染命令，这一版也只写出脚本，真渲染得另外跑。",
+   "seconds": 5.0
+  },
+  "022": {
+   "hash": "4683a98c7cd3944f",
+   "text": "如果你也以为 AI 用软件就得点鼠标，点个免费的赞。",
+   "spoken": "如果你也以为AI用软件就得点鼠标，点个免费的赞。",
+   "seconds": 4.44
+  }
+ }
+}
