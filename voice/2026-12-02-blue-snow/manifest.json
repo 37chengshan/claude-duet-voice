@@ -2,7 +2,7 @@
  "slug": "2026-12-02-blue-snow",
  "voice": "stella",
  "lines": 17,
- "lines_sha": "75936458a870ce1b",
+ "lines_sha": "baebc93cae6384b6",
  "complete": true,
  "clips": {
   "001": {
@@ -102,10 +102,10 @@
    "seconds": 3.6
   },
   "017": {
-   "hash": "ee13292f63c03ca5",
-   "text": "如果你也以为雪里的蓝是天空映的，点个免费的赞。",
-   "spoken": "如果你也以为雪里的蓝是天空映的，点个免费的赞。",
-   "seconds": 4.64
+   "hash": "83bd6e1ee49a2d02",
+   "text": "如果你也以为雪坑的蓝跟天空一样是散射的，点个免费的赞。",
+   "spoken": "如果你也以为雪坑的蓝跟天空一样是散射的，点个免费的赞。",
+   "seconds": 5.24
   }
  }
 }
