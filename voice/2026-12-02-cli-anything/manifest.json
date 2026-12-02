@@ -1,8 +1,8 @@
 {
  "slug": "2026-12-02-cli-anything",
  "voice": "stella",
- "lines": 22,
- "lines_sha": "6e4df3a583150634",
+ "lines": 21,
+ "lines_sha": "c66e98b3091ae5c6",
  "complete": true,
  "clips": {
   "001": {
@@ -54,88 +54,82 @@
    "seconds": 5.16
   },
   "009": {
-   "hash": "15c38be21cb05c2e",
-   "text": "再在后台调起真软件：LibreOffice 无界面转 PDF，",
-   "spoken": "再在后台调起真软件：LibreOffice无界面转PDF，",
-   "seconds": 4.96
+   "hash": "9c1fac207f936096",
+   "text": "再在后台调起真软件，真正把 PDF、视频和图片渲染出来。",
+   "spoken": "再在后台调起真软件，真正把PDF、视频和图片渲染出来。",
+   "seconds": 5.76
   },
   "010": {
-   "hash": "07305580e9a8b79e",
-   "text": "剪辑工程交给 melt 渲染，GIMP 跑批处理脚本。",
-   "spoken": "剪辑工程交给melt渲染，GIMP跑批处理脚本。",
-   "seconds": 4.64
-  },
-  "011": {
    "hash": "0fcf05eb3a97d6e7",
    "text": "这些命令行是谁写的？不是一个生成器程序，",
    "spoken": "这些命令行是谁写的？不是一个生成器程序，",
-   "seconds": 3.76
+   "seconds": 3.96
   },
-  "012": {
+  "011": {
    "hash": "a6923743d8ed56b9",
    "text": "而是一份七百多行的说明书，让编程 AI 分七个阶段照着写。",
    "spoken": "而是一份七百多行的说明书，让编程AI分七个阶段照着写。",
-   "seconds": 5.2
+   "seconds": 5.48
   },
-  "013": {
+  "012": {
    "hash": "06234d8ead68b108",
    "text": "第一阶段，就是找到引擎，把每个按钮对上一个函数。",
    "spoken": "第一阶段，就是找到引擎，把每个按钮对上一个函数。",
-   "seconds": 4.56
+   "seconds": 4.44
   },
-  "014": {
+  "013": {
    "hash": "5578cc2153c73e88",
    "text": "测试也必须调用真软件：",
    "spoken": "测试也必须调用真软件：",
-   "seconds": 2.28
+   "seconds": 2.4
   },
-  "015": {
+  "014": {
    "hash": "62b46980af3290ce",
    "text": "导出的 PDF 要验文件头，软件没装就判失败，不许跳过。",
    "spoken": "导出的PDF要验文件头，软件没装就判失败，不许跳过。",
-   "seconds": 5.4
+   "seconds": 5.24
   },
-  "016": {
+  "015": {
    "hash": "341691b18532bad3",
    "text": "写完再从代码里抽出一份技能说明，",
    "spoken": "写完再从代码里抽出一份技能说明，",
-   "seconds": 3.08
+   "seconds": 3.0
+  },
+  "016": {
+   "hash": "12b87feed02c4ef9",
+   "text": "AI 一读就知道能调哪些命令。",
+   "spoken": "AI一读就知道能调哪些命令。",
+   "seconds": 2.76
   },
   "017": {
-   "hash": "09c776490299eb65",
-   "text": "AI 读了就知道有哪些命令，加个 json 参数就出结构化结果。",
-   "spoken": "AI读了就知道有哪些命令，加个json参数就出结构化结果。",
-   "seconds": 4.92
-  },
-  "018": {
    "hash": "49bc4362674e4a39",
    "text": "注册表里登记了 79 个，cli-hub 一条命令就能装。",
    "spoken": "注册表里登记了七十九个，cli-hub一条命令就能装。",
-   "seconds": 4.72
+   "seconds": 4.96
+  },
+  "018": {
+   "hash": "c4859ca7a524e5f5",
+   "text": "但别全信说明：仓库里写着不许兜底，",
+   "spoken": "但别全信说明：仓库里写着不许兜底，",
+   "seconds": 3.32
   },
   "019": {
-   "hash": "85ebcc64d0741688",
-   "text": "但别全信 README：它说不许兜底，",
-   "spoken": "但别全信README：它说不许兜底，",
-   "seconds": 3.36
-  },
-  "020": {
-   "hash": "76f325ecc0c56a76",
-   "text": "可 GIMP 没装时，代码会退回 Pillow 库自己画。",
-   "spoken": "可GIMP没装时，代码会退回Pillow库自己画。",
+   "hash": "bbb7927268c76d10",
+   "text": "可 GIMP 没装时，代码会退回一个普通图像库自己画。",
+   "spoken": "可GIMP没装时，代码会退回一个普通图像库自己画。",
    "seconds": 4.88
   },
-  "021": {
-   "hash": "7ff368fbcb5a9a7d",
-   "text": "Blender 的渲染命令，这一版也只写出脚本，真渲染得另外跑。",
-   "spoken": "Blender的渲染命令，这一版也只写出脚本，真渲染得另外跑。",
-   "seconds": 5.0
+  "020": {
+   "hash": "d745f224a23dfeb2",
+   "text": "Blender 的渲染命令，这一版也只写出脚本。",
+   "spoken": "Blender的渲染命令，这一版也只写出脚本。",
+   "seconds": 3.48
   },
-  "022": {
+  "021": {
    "hash": "4683a98c7cd3944f",
    "text": "如果你也以为 AI 用软件就得点鼠标，点个免费的赞。",
    "spoken": "如果你也以为AI用软件就得点鼠标，点个免费的赞。",
-   "seconds": 4.44
+   "seconds": 4.68
   }
  }
 }
