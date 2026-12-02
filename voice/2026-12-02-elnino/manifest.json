@@ -2,14 +2,14 @@
  "slug": "2026-12-02-elnino",
  "voice": "stella",
  "lines": 22,
- "lines_sha": "c314b12ed7f20656",
+ "lines_sha": "74494ffa6cb6a4a2",
  "complete": true,
  "clips": {
   "001": {
-   "hash": "5e36ccda15c5acdf",
-   "text": "厄尔尼诺 12 月前后到顶，",
-   "spoken": "厄尔尼诺十二月前后到顶，",
-   "seconds": 2.6
+   "hash": "1af65fe35d06a5fc",
+   "text": "厄尔尼诺预计 12 月前后到顶，",
+   "spoken": "厄尔尼诺预计十二月前后到顶，",
+   "seconds": 2.96
   },
   "002": {
    "hash": "bbc4ffa501c9c914",
@@ -102,10 +102,10 @@
    "seconds": 3.32
   },
   "017": {
-   "hash": "2ac4b2c9d2189047",
-   "text": "海温 12 月到顶，多出的热，往往算进下一年。",
-   "spoken": "海温十二月到顶，多出的热，往往算进下一年。",
-   "seconds": 4.56
+   "hash": "0770dd740cb6c83d",
+   "text": "海温预计 12 月到顶，多出的热，往往算进下一年。",
+   "spoken": "海温预计十二月到顶，多出的热，往往算进下一年。",
+   "seconds": 4.48
   },
   "018": {
    "hash": "e83e9ad65cc4df92",
