@@ -2,7 +2,7 @@
  "slug": "2026-12-03-candy-apple",
  "voice": "stella",
  "lines": 13,
- "lines_sha": "8d933726cb930af3",
+ "lines_sha": "4064b9ccff6c8b4b",
  "complete": true,
  "clips": {
   "001": {
@@ -36,10 +36,10 @@
    "seconds": 4.16
   },
   "006": {
-   "hash": "c0f197bf43929696",
-   "text": "里面没有晶粒乱反光，所以透明又脆。",
-   "spoken": "里面没有晶粒乱反光，所以透明又脆。",
-   "seconds": 3.76
+   "hash": "fe4adc498b38822f",
+   "text": "里面没有晶粒乱反光，所以像玻璃一样透明。",
+   "spoken": "里面没有晶粒乱反光，所以像玻璃一样透明。",
+   "seconds": 3.88
   },
   "007": {
    "hash": "a7f583a1d6eed190",
