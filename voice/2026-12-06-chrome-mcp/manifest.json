@@ -2,7 +2,7 @@
  "slug": "2026-12-06-chrome-mcp",
  "voice": "stella",
  "lines": 17,
- "lines_sha": "572245d26ea975a2",
+ "lines_sha": "fde6082958578754",
  "complete": true,
  "clips": {
   "001": {
@@ -24,10 +24,10 @@
    "seconds": 4.88
   },
   "004": {
-   "hash": "6e54414c08012411",
-   "text": "那是无障碍树，读屏软件念网页就靠它。",
-   "spoken": "那是无障碍树，读屏软件念网页就靠它。",
-   "seconds": 3.68
+   "hash": "02afede12bc17184",
+   "text": "那是无障碍树，屏幕阅读器念网页就靠它。",
+   "spoken": "那是无障碍树，屏幕阅读器念网页就靠它。",
+   "seconds": 3.84
   },
   "005": {
    "hash": "1682d6a3e15a002d",
