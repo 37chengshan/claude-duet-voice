@@ -2,7 +2,7 @@
  "slug": "2026-12-04-openworker",
  "voice": "stella",
  "lines": 18,
- "lines_sha": "64adbfee486a59d6",
+ "lines_sha": "e1a767d18bdb17e7",
  "complete": true,
  "clips": {
   "001": {
@@ -90,10 +90,10 @@
    "seconds": 3.48
   },
   "015": {
-   "hash": "65e4ecfd9b1561bd",
-   "text": "每一步都记下谁批的，命令还能关进无密钥沙箱。",
-   "spoken": "每一步都记下谁批的，命令还能关进无密钥沙箱。",
-   "seconds": 4.48
+   "hash": "1ae094967ec03667",
+   "text": "每一步都记下谁批的，命令还能关进不放密钥的沙箱。",
+   "spoken": "每一步都记下谁批的，命令还能关进不放密钥的沙箱。",
+   "seconds": 4.52
   },
   "016": {
    "hash": "353dbe72dfc52c8b",
